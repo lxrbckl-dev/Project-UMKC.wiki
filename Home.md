@@ -1,9 +1,8 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project UMKC
+> Get notified on Discord when your Zoom classes commence.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
